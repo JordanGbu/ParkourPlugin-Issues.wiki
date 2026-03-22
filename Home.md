@@ -10,7 +10,7 @@ Welcome to the official Wiki for the Parkour plugin. This plugin is designed to 
 *   **🖥️ 100% GUI Management:** Create, edit, rename, and delete parkours, or manage rewards without having to remember a single command. Everything is visual and intuitive.
 *   **✨ Holograms & Animations:** Floating holograms for live timers (above the player's head), global leaderboards, and full support for dynamic animations (like `%animation:rainbow-name%`).
 *   **🛡️ Anti-Cheat Restrictions:** Prevents cheating by blocking creative flight, combat (PvP/PvE), block breaking, ender pearls, and inventory access while players are in an active parkour session.
-*   **🎁 Smart Rewards:** Configure console commands, player commands, and personalized custom messages. Rewards are automatically executed when a player beats their Personal Best.
+*   **🎁 Smart Rewards:** Configure console commands, player commands, and personalized custom messages. Rewards are automatically executed when a player completes the parkour for the **very first time**.
 *   **🗺️ Exploration Mode:** Gamify your server by hiding parkours as "???" in the main menu until the player finds them in the world and steps on their start plate.
 *   **🌐 Multi-Language:** Full support for English and Spanish (`messages_en.yml` / `messages_es.yml`), plus native extended support for MiniMessage formatting.
 
@@ -85,7 +85,7 @@ Rewards are managed by navigating to `/pka` -> **Right Click** on a parkour -> *
 ## 💡 Frequently Asked Questions (FAQ)
 
 **Q: Why don't I receive rewards when I finish the parkour while testing the plugin?**
-**A:** By design, rewards are only given the **first time** you beat your own `Personal Best`. Once you finish, your time is saved in the database. To test rewards again, open `/pka edit`, right-click the parkour, click the TNT block (Reset Leaderboard) to wipe your record, and run the parkour again.
+**A:** By design, rewards are only given the **very first time** you ever complete that specific parkour. Once you finish it for the first time, your time is saved in the database. To test rewards again, open `/pka edit`, right-click the parkour, click the TNT block (Reset Leaderboard) to wipe your record, and run the parkour again.
 
 **Q: How do I modify the inventory given to a player while jumping?**
 **A:** Go to `config.yml` -> `session-items` section. There you can define the *Slot* and *Material* for the Quick Restart (Back to start), Checkpoint, and Quit items.
