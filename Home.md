@@ -25,8 +25,8 @@ Welcome to the official Wiki for the Parkour plugin. This plugin is designed to 
 4. You will automatically enter **Setup Mode**, and your inventory will temporarily change.
 5. Physically place the provided plates in the world:
    * **Gold Plate (Start):** Where players begin the parkour.
-   * **Iron Plate(s) (Checkpoint):** Along the path to divide the map into segments.
-   * **Diamond Plate (Finish):** Where the parkour ends.
+   * **Polished Blackstone Plate(s) (Checkpoint):** Along the path to divide the map into segments.
+   * **Iron Plate (Finish):** Where the parkour ends.
 6. Once the route is ready, click the green **Save & Exit** item in your inventory.
 
 ### Placing a Top Hologram (Leaderboard)
